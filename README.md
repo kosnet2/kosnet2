@@ -11,6 +11,6 @@ backends, and lately LLM agents that do real operational work.
 **Featured**
 - [invoice-intake-agent](https://github.com/kosnet2/invoice-intake-agent): supplier invoices → reviewed Shopify drafts and ledgered stock; Claude extraction, human-approved writes, MCP server
 - [smad](https://github.com/kosnet2/smad): low-level system monitoring and anomaly detection framework (published)
-- [hashcode-2020-solution](https://github.com/kosnet2/hashcode-2020-solution): Google Hash Code 2020
+- [google-hashcode](https://github.com/kosnet2/google-hashcode): Google Hash Code solutions (2019 Photo slideshow, 2020 Book Scanning)
 
 [LinkedIn](https://www.linkedin.com/in/karlen-avogian)
